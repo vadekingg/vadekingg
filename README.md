@@ -1,4 +1,9 @@
-## Hi there 👋
+![wake up](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXZuYTNzdzlnNGtpemVhdTMwcnhsMDR2Zjh1Nno4cDR6azhxcTQ4MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DY1KSjEuVMarPIzfkq/giphy.gif)
+
+##### Welcome In My Castlee 🐉🏰
+
+Welcome to my GitHub Castle Profile🏰!
+The prince of shadows codes in silence—beginnings today, dominion tomorrow, haha...
 
 <!--
 **vadekingg/vadekingg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +19,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🕯️ Students who are very enthusiastic about learning
+- 📖 Languages: -
+- ⚔️ Exploring C++, Arduino, ESP32/ESP8266, Web Dev, Game Dev
+- 🐉 Interested in all things interesting
+- 🦅 Tools: Git, VSCode
+- 🕶️ Want to be what is meant by 'the best'
